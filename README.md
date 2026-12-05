@@ -34,6 +34,8 @@ I am passionate about transforming raw data into meaningful business insights th
 - KPI reporting using Pivot Tables, Pivot Charts and Slicers.
 - Product, city and monthly sales performance analysis.
 
+![Excel Dashboard](https://raw.githubusercontent.com/haiderhammad74-dot/ecommerce-sales-performance-dashboard-excel/main/dashboard-preview.png)
+
 [View Project](https://github.com/haiderhammad74-dot/ecommerce-sales-performance-dashboard-excel)
 
 ### 02. Online Retail Analytics
