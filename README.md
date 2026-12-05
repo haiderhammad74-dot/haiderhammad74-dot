@@ -59,7 +59,7 @@ I am passionate about transforming raw data into meaningful business insights th
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad-khalique)
 
-[![Resume](https://img.shields.io/badge/Resume-238636?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://haiderhammad74-dot.github.io/Hammad_Haider_Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-238636?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNNCAyVjIyaDE2VjhsLTYtNnoiLz48cGF0aCBkPSJNMTQgMnY2aDZNOCAxMmg4TTggMTZoOCIvPjwvc3ZnPg==)](https://haiderhammad74-dot.github.io/Hammad_Haider_Resume.pdf)
 
 ---
 
