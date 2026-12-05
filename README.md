@@ -1,3 +1,5 @@
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=220&section=header&text=Hammad%20Khalique%20Haider&fontSize=35&fontColor=FFFFFF&desc=Data%20Analyst%20%7C%20Excel%20%7C%20SQL%20%7C%20Power%20BI%20%7C%20Python&descSize=16&descAlignY=65)
+
 # Hi there, I'm Hammad 👋
 
 ### Aspiring Data Analyst | B.Tech CSE – Data Science
