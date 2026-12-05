@@ -59,6 +59,8 @@ I am passionate about transforming raw data into meaningful business insights th
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad-khalique)
 
+[![Resume](https://img.shields.io/badge/Resume-238636?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://haiderhammad74-dot.github.io/Hammad_Haider_Resume.pdf)
+
 ---
 
 *Turning data into insights and insights into decisions.*
