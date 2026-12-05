@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi there, I'm Hammad 👋
 
-<!--
-**haiderhammad74-dot/haiderhammad74-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | B.Tech CSE – Data Science
 
-Here are some ideas to get you started:
+I am passionate about transforming raw data into meaningful business insights through data cleaning, analysis, visualization, and interactive dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science & Engineering
+- 📊 Interested in Data Analytics and Business Intelligence
+- 🌱 Continuously improving my analytical and technical skills
+- 💼 Open to entry-level Data Analyst opportunities
+
+---
+
+## 🛠️ Technical Skills
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Core Competencies:** Data Cleaning, Exploratory Data Analysis, SQL Queries, DAX, Pivot Tables, KPI Reporting and Dashboard Development.
+
+---
+
+## 📂 Featured Projects
+
+### 01. E-Commerce Sales Performance Dashboard
+
+**Tools:** Microsoft Excel
+
+- Interactive sales and profitability dashboard.
+- KPI reporting using Pivot Tables, Pivot Charts and Slicers.
+- Product, city and monthly sales performance analysis.
+
+[View Project](https://github.com/haiderhammad74-dot/ecommerce-sales-performance-dashboard-excel)
+
+### 02. Online Retail Analytics
+
+**Tools:** MySQL, Power BI and DAX
+
+- End-to-end analysis of over 500,000 retail transaction records.
+- SQL-based data cleaning and business analysis.
+- Customer segmentation and interactive Power BI dashboard.
+
+[View Project](https://github.com/haiderhammad74-dot/Online-Retail-Analytics-SQL-PowerBI)
+
+---
+
+
+## 🤝 Connect with Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://haiderhammad74-dot.github.io/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad-khalique)
+
+---
+
+*Turning data into insights and insights into decisions.*
