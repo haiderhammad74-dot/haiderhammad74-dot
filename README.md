@@ -44,6 +44,8 @@ I am passionate about transforming raw data into meaningful business insights th
 - SQL-based data cleaning and business analysis.
 - Customer segmentation and interactive Power BI dashboard.
 
+![Online Retail Dashboard](https://raw.githubusercontent.com/haiderhammad74-dot/Online-Retail-Analytics-SQL-PowerBI/main/Online_Retail_Dashboard.png)
+
 [View Project](https://github.com/haiderhammad74-dot/Online-Retail-Analytics-SQL-PowerBI)
 
 ---
